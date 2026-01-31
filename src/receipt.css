@@ -1,0 +1,14 @@
+@media print {
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .print\:w-\[80mm\] {
+        width: 80mm;
+    }
+
+    button {
+        display: none !important;
+    }
+}
